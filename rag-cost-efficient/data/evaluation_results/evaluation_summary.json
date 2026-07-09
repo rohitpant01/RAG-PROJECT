@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-07-08T15:54:32.596070+00:00",
+  "total_questions": 20,
+  "avg_recall": 0.7315,
+  "avg_precision": 0.42,
+  "avg_hit_rate": 0.85,
+  "avg_mrr": 0.85,
+  "avg_ndcg": 0.7443,
+  "avg_faithfulness": 0.805,
+  "avg_relevance": 0.8225,
+  "avg_groundedness": 0.85,
+  "latency_stats": {
+    "mean_ms": 10.652,
+    "p50_ms": 10.215,
+    "p95_ms": 13.862,
+    "p99_ms": 14.133,
+    "min_ms": 8.399,
+    "max_ms": 14.252,
+    "count": 60
+  }
+}

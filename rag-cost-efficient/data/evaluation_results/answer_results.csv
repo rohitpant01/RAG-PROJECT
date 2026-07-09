@@ -1,0 +1,21 @@
+question,category,faithfulness,relevance,groundedness,retrieval_ms,generation_ms,total_ms
+What is the purpose of virtual environments in Python?,factual,1.0,1.0,1.0,15.774,3356.739,3372.512
+What are Python type hints and why are they useful?,factual,1.0,0.95,1.0,14.594,5969.978,5984.572
+What is a word embedding in machine learning?,factual,1.0,1.0,1.0,14.222,2151.543,2165.765
+What is Retrieval-Augmented Generation (RAG)?,factual,1.0,1.0,1.0,14.51,3528.561,3543.071
+What is auto-scaling in cloud computing?,factual,1.0,1.0,1.0,13.61,5504.316,5517.926
+"What is the difference between IaaS, PaaS, and SaaS?",factual,1.0,0.3,1.0,15.687,5565.986,5581.673
+What is gradient descent in machine learning?,factual,1.0,1.0,1.0,16.599,5777.937,5794.536
+What is the Global Interpreter Lock (GIL) in Python?,factual,1.0,1.0,1.0,20.696,5022.707,5043.403
+Why might a RAG system return irrelevant answers even with correct retrieval?,analytical,1.0,0.95,1.0,16.921,7535.315,7552.236
+How does chunk size affect RAG retrieval quality?,analytical,1.0,1.0,1.0,16.801,5071.336,5088.137
+What are the trade-offs between local and cloud-hosted embedding models?,analytical,1.0,1.0,1.0,18.347,4332.337,4350.684
+What factors should you consider when choosing between serverless and container-based deployment?,analytical,1.0,0.8,1.0,14.029,3888.225,3902.254
+How can Python developers mitigate the performance limitations of the GIL?,analytical,1.0,0.9,1.0,11.03,5720.616,5731.646
+Compare ChromaDB and Pinecone for vector storage in terms of cost and scalability.,comparison,1.0,1.0,1.0,15.359,3953.33,3968.69
+What are the differences between Python's asyncio and threading for I/O-bound tasks?,comparison,0.1,0.05,1.0,14.701,5669.849,5684.549
+Compare supervised and unsupervised learning approaches.,comparison,1.0,0.5,1.0,11.692,6316.217,6327.91
+"Compare AWS Lambda, Google Cloud Functions, and Azure Functions for serverless compute.",comparison,1.0,0.1,1.0,11.486,5989.613,6001.099
+What will be the dominant programming language in 2030?,unanswerable,0.0,0.9,0.0,13.926,3483.106,3497.032
+What is the exact revenue of OpenAI in the last fiscal quarter?,unanswerable,0.0,1.0,0.0,11.561,2529.557,2541.118
+Who will win the next Turing Award?,unanswerable,0.0,1.0,0.0,12.359,2095.437,2107.796

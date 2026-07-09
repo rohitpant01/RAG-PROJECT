@@ -1,0 +1,21 @@
+question,category,recall,precision,hit,mrr_score,ndcg,latency_ms
+What is the purpose of virtual environments in Python?,factual,0.6666666666666666,0.4,1.0,1.0,0.7653606369886217,9602.297
+What are Python type hints and why are they useful?,factual,1.0,0.6,1.0,1.0,0.9469024295259745,12.508
+What is a word embedding in machine learning?,factual,1.0,0.6,1.0,1.0,0.9469024295259745,11.68
+What is Retrieval-Augmented Generation (RAG)?,factual,0.6666666666666666,0.4,1.0,1.0,0.6713860725233041,11.735
+What is auto-scaling in cloud computing?,factual,0.75,0.6,1.0,1.0,0.8318724637288826,12.818
+"What is the difference between IaaS, PaaS, and SaaS?",factual,0.7142857142857143,1.0,1.0,1.0,1.0,12.386
+What is gradient descent in machine learning?,factual,1.0,0.6,1.0,1.0,0.9674679834891693,11.517
+What is the Global Interpreter Lock (GIL) in Python?,factual,1.0,0.6,1.0,1.0,0.9674679834891693,13.41
+Why might a RAG system return irrelevant answers even with correct retrieval?,analytical,0.6666666666666666,0.4,1.0,1.0,0.6508205185601091,13.82
+How does chunk size affect RAG retrieval quality?,analytical,1.0,0.4,1.0,1.0,0.9197207891481876,11.066
+What are the trade-offs between local and cloud-hosted embedding models?,analytical,0.5,0.2,1.0,1.0,0.6131471927654584,11.219
+What factors should you consider when choosing between serverless and container-based deployment?,analytical,1.0,0.6,1.0,1.0,1.0,10.571
+How can Python developers mitigate the performance limitations of the GIL?,analytical,0.6666666666666666,0.4,1.0,1.0,0.7653606369886217,12.908
+Compare ChromaDB and Pinecone for vector storage in terms of cost and scalability.,comparison,1.0,0.4,1.0,1.0,1.0,16.301
+What are the differences between Python's asyncio and threading for I/O-bound tasks?,comparison,1.0,0.4,1.0,1.0,0.9197207891481876,15.843
+Compare supervised and unsupervised learning approaches.,comparison,1.0,0.4,1.0,1.0,1.0,14.914
+"Compare AWS Lambda, Google Cloud Functions, and Azure Functions for serverless compute.",comparison,1.0,0.4,1.0,1.0,0.9197207891481876,14.542
+What will be the dominant programming language in 2030?,unanswerable,0.0,0.0,0.0,0.0,0.0,11.646
+What is the exact revenue of OpenAI in the last fiscal quarter?,unanswerable,0.0,0.0,0.0,0.0,0.0,14.336
+Who will win the next Turing Award?,unanswerable,0.0,0.0,0.0,0.0,0.0,12.23
